@@ -1,5 +1,27 @@
 [
   {
+    "id": "06de2e68a906db4fada470363144051c51f171b8",
+    "title": "Huangle (黃了): Jensen Huang and Nvidia, the Dimming of “Taiwan’s Shining Light” and AI",
+    "title_original": null,
+    "summary": "Written by Sheng-mei Ma. This article reflects on the rise and fall of Nvidia CEO Jensen Huang through the lens of public obsession with success stories from public icons with Taiwanese heritage. It reflects on societal anxieties surrounding AI technology, public figures, and the search for authentic identity through…",
+    "link": "https://taiwaninsight.org/2026/11/30/huangle-%e9%bb%83%e4%ba%86-jensen-huang-and-nvidia-the-dimming-of-taiwans-shining-light-and-ai/",
+    "link_key": "https://taiwaninsight.org/2026/11/30/huangle-%e9%bb%83%e4%ba%86-jensen-huang-and-nvidia-the-dimming-of-taiwans-shining-light-and-ai/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-11-30T09:00:00+00:00"
+  },
+  {
+    "id": "5fb61bcd558bcf2db15909e953fa656ac5db212f",
+    "title": "Miaoli magistrate criticizes KMT's 'disorganized' election campaign",
+    "title_original": null,
+    "summary": "Taipei, Nov. 30 (CNA) Miaoli County Magistrate Chung Tung-chin (鍾東錦) of the Kuomintang (KMT) criticized his party's leadership for its \"disorganized\" approach to Saturday's local elections, saying the party needed to quickly regroup and prepare for the 2028 national elections.",
+    "link": "https://focustaiwan.tw/politics/202611300005",
+    "link_key": "https://focustaiwan.tw/politics/202611300005",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-11-30T04:00:43+00:00"
+  },
+  {
     "id": "7597b6d9cc014e85d00d6554978e467c581f3713",
     "title": "MAC urges China to respect elections",
     "title_original": null,
@@ -625,38 +647,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-11-28T11:27:20+00:00"
-  },
-  {
-    "id": "545fa65eaa9f56e42f54743c5a09f10c78be84c0",
-    "title": "KMT's Wang Chung-ming declares reelection win as Lienchiang County magistrate",
-    "title_original": null,
-    "summary": "Taipei, Nov. 28 (CNA) Lienchiang County Magistrate Wang Chung-ming (王忠銘) of the Kuomintang (KMT) declared victory in his reelection bid at around 5 p.m. Saturday, saying he had defeated independent candidate Tsao Erh-yuan (曹爾元) in a rematch of their 2022 race.",
-    "link": "https://focustaiwan.tw/politics/202611280008",
-    "link_key": "https://focustaiwan.tw/politics/202611280008",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-28T09:27:16+00:00"
-  },
-  {
-    "id": "719772b51cdaf7fbbe30abba8e96e1a6b68d690b",
-    "title": "KMT's Chen Yu-jen declares win, set to become Kinmen's 1st female magistrate",
-    "title_original": null,
-    "summary": "Taipei, Nov. 28 (CNA) Kuomintang (KMT) Legislator Chen Yu-jen (陳玉珍) declared victory in a seven-way race for Kinmen County magistrate at around 5 p.m. Saturday, putting her on track to become the county's first female magistrate.",
-    "link": "https://focustaiwan.tw/politics/202611280007",
-    "link_key": "https://focustaiwan.tw/politics/202611280007",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-28T09:11:13+00:00"
-  },
-  {
-    "id": "9bc127669b74f205818f8f6741794ad69dc34084",
-    "title": "President Lai casts his vote in local elections, nuclear power referendum",
-    "title_original": null,
-    "summary": "Tainan, Nov. 28 (CNA) President Lai Ching-te (賴清德) returned to his hometown in Tainan Saturday morning to cast his ballots in the \"9-in-1\" local elections and a referendum on nuclear power.",
-    "link": "https://focustaiwan.tw/politics/202611280005",
-    "link_key": "https://focustaiwan.tw/politics/202611280005",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-28T04:41:04+00:00"
   }
 ]
