@@ -1,5 +1,60 @@
 [
   {
+    "id": "9d8ae89199f4217c551c58a27e0665f00edf4b44",
+    "title": "Can a Direct Flight Achieve What Diplomacy Cannot?",
+    "title_original": null,
+    "summary": "Written by Anand Chauhan. This article examines what a new air route can accomplish when formal diplomatic recognition remains absent. The author argues that the question of the Taiwan–India direct flight is not simply whether more Indians will fly to Taiwan, but whether easier travel can transform Taiwan from a…",
+    "link": "https://taiwaninsight.org/2026/12/01/can-a-direct-flight-achieve-what-diplomacy-cannot/",
+    "link_key": "https://taiwaninsight.org/2026/12/01/can-a-direct-flight-achieve-what-diplomacy-cannot/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-01T09:00:00+00:00"
+  },
+  {
+    "id": "618510b297f840d1eca7ec65a1b0182e83ed195b",
+    "title": "Taiwan military sees no immediate sign of PLA planning major drills",
+    "title_original": null,
+    "summary": "Taipei, Dec. 1 (CNA) Taiwan's military said Tuesday it had detected no signs of the People's Liberation Army (PLA) preparing large-scale military exercises around the country, a day after China's coast guard launched a new round of \"law enforcement patrols\" in waters to the east, following the Nov. 28 local elections.",
+    "link": "https://focustaiwan.tw/politics/202612010012",
+    "link_key": "https://focustaiwan.tw/politics/202612010012",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-01T08:14:14+00:00"
+  },
+  {
+    "id": "abd01c1889f80ac4017b5ddd66734f857c24ff3d",
+    "title": "Recounts ordered in close local election races in Hualien, Yunlin",
+    "title_original": null,
+    "summary": "Taipei, Dec. 1 (CNA) A recount of votes cast Saturday in three closely contested local government races will begin over the next few days, district courts said Tuesday.",
+    "link": "https://focustaiwan.tw/politics/202612010009",
+    "link_key": "https://focustaiwan.tw/politics/202612010009",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-01T06:21:06+00:00"
+  },
+  {
+    "id": "b316810cb3cac43c8196e4de2306855151509743",
+    "title": "Taiwan left out of Interpol annual meeting again: MOFA",
+    "title_original": null,
+    "summary": "Taipei, Dec. 1 (CNA) The Ministry of Foreign Affairs (MOFA) said Tuesday that Taiwan has once again been excluded from the International Criminal Police Organization's (Interpol) ongoing annual meeting in Hong Kong, despite decades of efforts to rejoin the organization, which facilitates international police…",
+    "link": "https://focustaiwan.tw/politics/202612010008",
+    "link_key": "https://focustaiwan.tw/politics/202612010008",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-01T05:58:03+00:00"
+  },
+  {
+    "id": "df9d8a6bfc89586a53de91d960289340aa5128c8",
+    "title": "MAC questions optics of Kinmen magistrate-elect's swift Beijing visit",
+    "title_original": null,
+    "summary": "Taipei, Dec. 1 (CNA) Taiwan's top China affairs official on Tuesday said those engaging in cross-strait exchanges should \"pay attention to national security, international perceptions and public sentiment\" after Kinmen County Magistrate-elect Chen Yu-jen (陳玉珍) met with a senior Chinese official in Beijing.",
+    "link": "https://focustaiwan.tw/politics/202612010005",
+    "link_key": "https://focustaiwan.tw/politics/202612010005",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-01T05:32:56+00:00"
+  },
+  {
     "id": "0d9c60d8a28a090a94ae4579049217d7b44c82cf",
     "title": "No word from Lai on Cabinet reshuffle yet: DPP caucus",
     "title_original": null,
@@ -306,170 +361,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-11-29T12:20:15+00:00"
-  },
-  {
-    "id": "70070828824c9b5aafa717ce0bec4fbfc43a05be",
-    "title": "3 election candidates to seek recounts after narrow defeats",
-    "title_original": null,
-    "summary": "Taipei, Nov. 29 (CNA) Three candidates who narrowly lost Taiwan's Nov. 28 local elections said Sunday they would seek recounts, with two of them stating they had already filed applications with district courts.",
-    "link": "https://focustaiwan.tw/politics/202611290014",
-    "link_key": "https://focustaiwan.tw/politics/202611290014",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-29T09:50:08+00:00"
-  },
-  {
-    "id": "9ef8b9823ab56343ba94e045dfa077f39a2fdc86",
-    "title": "Business groups urge post-election unity, energy policy shift",
-    "title_original": null,
-    "summary": "Taipei, Nov. 29 (CNA) Taiwan's business community on Sunday urged the ruling and opposition parties to work together to boost the economy following local elections and the passage of a referendum calling for an end to the central government's \"nuclear-free homeland\" policy.",
-    "link": "https://focustaiwan.tw/business/202611290013",
-    "link_key": "https://focustaiwan.tw/business/202611290013",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-29T09:33:05+00:00"
-  },
-  {
-    "id": "eea59b0af1aad41def99f187780e5a6f2762b404",
-    "title": "DPP leads in major cities' council seats, KMT ahead nationwide",
-    "title_original": null,
-    "summary": "Taipei, Nov. 29 (CNA) The ruling Democratic Progressive Party (DPP) won more city council seats than the Kuomintang (KMT) in Taiwan's six special municipalities in the local elections held Saturday, although the KMT remained the largest party in local councils nationwide, according to Central Election Commission…",
-    "link": "https://focustaiwan.tw/politics/202611290010",
-    "link_key": "https://focustaiwan.tw/politics/202611290010",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-29T08:45:58+00:00"
-  },
-  {
-    "id": "da86c1a8752b6bf12c16faa2f212d3c6725320c1",
-    "title": "Taiwan calls on Beijing to respect voters' choices after local elections",
-    "title_original": null,
-    "summary": "Taipei, Nov. 29 (CNA) Taiwan's top China affairs agency on Sunday urged Beijing to respect Taiwan's democracy and the choices of its people after the Chinese government responded to Saturday's local election results by reiterating its goal of unification.",
-    "link": "https://focustaiwan.tw/politics/202611290008",
-    "link_key": "https://focustaiwan.tw/politics/202611290008",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-29T05:58:51+00:00"
-  },
-  {
-    "id": "1a14791e6c00efbd1092321ff5e856bc0e70808d",
-    "title": "DPP's local election gains reflect voter appetite for change: Analysts",
-    "title_original": null,
-    "summary": "Taipei, Nov. 29 (CNA) The ruling Democratic Progressive Party's (DPP) gains in Taiwan's local elections, in which it wrested control of six cities and counties from the Kuomintang (KMT), reflected a desire for political change among voters, analysts said.",
-    "link": "https://focustaiwan.tw/politics/202611290007",
-    "link_key": "https://focustaiwan.tw/politics/202611290007",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-11-29T05:49:48+00:00"
-  },
-  {
-    "id": "1a83ad38463a9375bdfe74f11cb3296b7b00c068",
-    "title": "DPP gains ground as KMT holds Taipei",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "a2d842b4ae5fdc60f9ae16b533119165d6d952f3",
-    "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "92008a502f6ff13bff1f55902b34bf908a975c91",
-    "title": "2026 Elections: DPP wins Taichung after eight years",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868582",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868582",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "8e7ea825e0d5811e6323e8d420aca785a6ad2050",
-    "title": "2026 Elections: Chiang Wan-an wins re-election bid in Taipei",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "c9cbc31bbe3552bdcae6cb50c439cac285c30139",
-    "title": "2026 Elections: Lee claims victory in New Taipei City",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868584",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868584",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "a90b7d51d023e668b75338c775ea3dbcf57066b2",
-    "title": "2026 Elections: DPP takes control of Yilan County and Chiayi City",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "27965885a098883f8b08c9a8f78f53c4533da6d3",
-    "title": "2026 Elections: DPP takes Hsinchu County from KMT",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868586",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868586",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "922b883656a17ef841354cb9e129d1cec2b30eb4",
-    "title": "2026 Elections: DPP consolidates hold on southern counties, cities",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868587",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868587",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "74c05d01e04615a54fa96c2ac4a607b22dd95249",
-    "title": "2026 Elections: Police investigate 177 poll incidents across the nation",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868588",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
-  },
-  {
-    "id": "e37c4b1b34ad904a3ab306c819dae06d78a4315d",
-    "title": "EDITORIAL: Election day recoloration",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/11/29/2003868562",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/11/29/2003868562",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-11-29T00:00:00+00:00"
   }
 ]
