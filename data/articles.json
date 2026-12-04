@@ -1,5 +1,93 @@
 [
   {
+    "id": "d764b81a267d1eba3ed46dbd8e5d6b16975b7b7f",
+    "title": "Premier turns down KMT’s NT$20,000 payout bill",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/05/2003868908",
+    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/05/2003868908",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "id": "3a1ef4bf32dd3e0c5da5d8bb624e45cd6aa888ef",
+    "title": "Association honors baseball star for promoting Japan-Taiwan friendship",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868923",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868923",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "id": "e24e1c74a5e32bfcaa468667b54e14685c503f30",
+    "title": "Modi’s Indian parliament deal comes with a catch",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/05/2003868903",
+    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/05/2003868903",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "id": "163af01b26361215cc58a66abedb17a5458bdad9",
+    "title": "South Korea seeks UNESCO heritage listing for taekwondo alongside North",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/sport/archives/2026/12/05/2003868916",
+    "link_key": "https://www.taipeitimes.com/News/sport/archives/2026/12/05/2003868916",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "id": "9cb7b43c8d6b38c19bb81f99217c9c9092c8054e",
+    "title": "Iran courts neighbors as it seeks US sanctions relief",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/05/2003868939",
+    "link_key": "https://www.taipeitimes.com/News/world/archives/2026/12/05/2003868939",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-05T00:00:00+00:00"
+  },
+  {
+    "id": "c2087895a698a56de848bce073297c86dd037667",
+    "title": "Cabinet open to expanding stabilization fund's scale to NT$2 trillion",
+    "title_original": null,
+    "summary": "Taipei, Dec. 4 (CNA) Premier Cho Jung-tai (卓榮泰) said Friday that the Cabinet is open to a legislative proposal to raise the National Financial Stabilization Fund's operating scale fourfold to NT$2 trillion (US$60.64 billion).",
+    "link": "https://focustaiwan.tw/business/202612040019",
+    "link_key": "https://focustaiwan.tw/business/202612040019",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-04T11:02:33+00:00"
+  },
+  {
+    "id": "9ecb287fa8c205920cbb753cf3741ac080639c65",
+    "title": "APEC Trilateral Summit: Taiwan and the Risks of Great-power Deal-making",
+    "title_original": null,
+    "summary": "Written by Brian Hioe. This article examines Taiwanese fears that the Trump-Xi-Putin meeting on the sidelines of APEC could herald great-power deal-making reminiscent of Yalta. It traces concerns that Washington could negotiate Taiwan's future without Taipei's consent, similar to the anxieties in Ukraine. Taiwan…",
+    "link": "https://taiwaninsight.org/2026/12/04/apec-trilateral-summit-taiwan-and-the-risks-of-great-power-deal-making/",
+    "link_key": "https://taiwaninsight.org/2026/12/04/apec-trilateral-summit-taiwan-and-the-risks-of-great-power-deal-making/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-04T09:00:00+00:00"
+  },
+  {
+    "id": "2db529d4c8f03f8879db2cca84093088c331c5f9",
+    "title": "TSMC to continue site search after Cabinet approves Longtan expansion",
+    "title_original": null,
+    "summary": "Taipei, Dec. 4 (CNA) Taiwan Semiconductor Manufacturing Co. (TSMC) said Friday it would continue working with authorities to evaluate potential sites for new facilities after the Cabinet approved a plan to expand Longtan Science Park in Taoyuan on Wednesday.",
+    "link": "https://focustaiwan.tw/business/202612040011",
+    "link_key": "https://focustaiwan.tw/business/202612040011",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-04T07:35:12+00:00"
+  },
+  {
     "id": "063daa588ad2adfaee12be2bc1b118fe892b9bc4",
     "title": "DPP's local election gains could give Lai more room on defense: Scholar",
     "title_original": null,
@@ -174,27 +262,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "527ffb95b9a9e6f34b52257f9d2687e102463189",
-    "title": "KMT chair apologizes for election setbacks, vows to lead party into 2028",
-    "title_original": null,
-    "summary": "Taipei, Dec. 2 (CNA) Kuomintang (KMT) Chairperson Cheng Li-wun (鄭麗文) apologized Wednesday for the party's local election setbacks, while signaling she would remain at the helm and lead the party into the 2028 presidential election.",
-    "link": "https://focustaiwan.tw/politics/202612020022",
-    "link_key": "https://focustaiwan.tw/politics/202612020022",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-02T11:09:04+00:00"
-  },
-  {
-    "id": "8f0b7787dccb7c04b0c09214856264b3e07f9d8d",
-    "title": "What APEC 2026 Means for Taiwan",
-    "title_original": null,
-    "summary": "Written by Kristy Hsu. This article examines the implications of APEC 2026 for Taiwan, highlighting opportunities to advance regional trade integration, digital health and AI governance. It argues that even as US-China competition continues to constrain the extent of economic and technological collaboration, Taiwan…",
-    "link": "https://taiwaninsight.org/2026/12/02/what-apec-2026-means-for-taiwan/",
-    "link_key": "https://taiwaninsight.org/2026/12/02/what-apec-2026-means-for-taiwan/",
-    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
-    "category": "analysis",
-    "published": "2026-12-02T09:00:00+00:00"
   }
 ]
