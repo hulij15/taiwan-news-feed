@@ -1,5 +1,16 @@
 [
   {
+    "id": "1c85073fb211fc5e1d3cbc1d6b3a0794133d058a",
+    "title": "Trump says decision will be made on US$14 billion Taiwan arms sale",
+    "title_original": null,
+    "summary": "Washington, Dec. 4 (CNA) U.S. President Donald Trump said Friday that his administration would decide on a pending US$14 billion arms sale to Taiwan, short of specifying when.",
+    "link": "https://focustaiwan.tw/politics/202612050004",
+    "link_key": "https://focustaiwan.tw/politics/202612050004",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-05T04:07:10+00:00"
+  },
+  {
     "id": "d764b81a267d1eba3ed46dbd8e5d6b16975b7b7f",
     "title": "Premier turns down KMT’s NT$20,000 payout bill",
     "title_original": null,
@@ -196,71 +207,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-12-03T08:56:10+00:00"
-  },
-  {
-    "id": "b4a178013f03e54425d3f8c79e0917884283fc66",
-    "title": "KMT’s Cheng Li-wun apologizes over election results",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868800",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868800",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "f0924079652adf62d97f34ad3d57d9be4a59d2f5",
-    "title": "Beijing weaponizes fruit trade, lawmakers warn",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868801",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868801",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "77f9d9334336076ccb9f6f7986ebd0b3e3f67a99",
-    "title": "Elections challenge to Beijing’s ambitions: think tank",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868802",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868802",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "45d3799fd400fdd8ccb39a8ceb3dd260df60f3ef",
-    "title": "Local elections were a green victory",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/03/2003868778",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/03/2003868778",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "c57f734fd78faf71354ad0b0a076e8947b857af7",
-    "title": "Beijing’s integration plan and Taiwan",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/03/2003868780",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/03/2003868780",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
-  },
-  {
-    "id": "12c4493ae74fc11c8fce099931c2c540dc6e9e52",
-    "title": "Notes from Central Taiwan: Aging population is keeping the KMT alive",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/03/2003868784",
-    "link_key": "https://www.taipeitimes.com/News/feat/archives/2026/12/03/2003868784",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-03T00:00:00+00:00"
   }
 ]
