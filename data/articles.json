@@ -1,5 +1,49 @@
 [
   {
+    "id": "80df5f8e296838ac7c3f4487f7777555703c24b3",
+    "title": "TPP seeks probe into corporate investment scandal",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869080",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869080",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-08T00:00:00+00:00"
+  },
+  {
+    "id": "56c9fb318de651766f08302b5d98eb0f56990f72",
+    "title": "Taiwan’s Thailand envoy tapped as vice foreign minister",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869083",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869083",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-08T00:00:00+00:00"
+  },
+  {
+    "id": "f99d94ab52f6917c0ae2e9d690fd02ccab58383a",
+    "title": "Oversight aids national security",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/08/2003869059",
+    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/08/2003869059",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-08T00:00:00+00:00"
+  },
+  {
+    "id": "dbc628092b9c847bfef83afdca1765cf30ae7968",
+    "title": "Taiwan's top envoy to Thailand named as new vice foreign minister",
+    "title_original": null,
+    "summary": "Taipei, Dec. 7 (CNA) Taiwan's representative to Thailand, Peter Lan (藍夏禮), has been named to take the place of Baushuan Ger (葛葆萱) as the country's vice foreign minister after Ger retires in the near future, a source told CNA Monday.",
+    "link": "https://focustaiwan.tw/politics/202612070020",
+    "link_key": "https://focustaiwan.tw/politics/202612070020",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-07T11:26:44+00:00"
+  },
+  {
     "id": "ade184afbecd1a379b8b1408d47c49a9968e62dc",
     "title": "What Does Taiwan Look Like from the Sea? The Ovayan Voyage to Batanes",
     "title_original": null,
@@ -53,27 +97,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-12-06T08:04:14+00:00"
-  },
-  {
-    "id": "cf39912ab7229c16a9503efc809b4c6f8ea9732e",
-    "title": "US’ Trump gives no timeline for arms sale",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-06T00:00:00+00:00"
-  },
-  {
-    "id": "924117bf69a85efbcc285990e1b7219cc128e7b8",
-    "title": "Voters are undeterred by Beijing",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-06T00:00:00+00:00"
   }
 ]
