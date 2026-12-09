@@ -1,5 +1,93 @@
 [
   {
+    "id": "ad4352a104f5a9af499423b81b9a33547c86dce5",
+    "title": "S Korea’s ruling party moves to impeach top judge",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869200",
+    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/10/2003869200",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "id": "689a1011e7c5146c1ad726aa51e9f88691a90c42",
+    "title": "Doctors warn of stroke risk after elections",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869218",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869218",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "id": "51c01731ef9ffb47d115d9f1f058d71ff9bf2c4c",
+    "title": "EDITORIAL: KMT must back defense",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869185",
+    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869185",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "id": "1efa2e83429966a94906f7ecc536369bd55a9147",
+    "title": "On electoral reforms for indigenous communities",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869188",
+    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869188",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-10T00:00:00+00:00"
+  },
+  {
+    "id": "3e6a1913be127fd623aa1b1e27771ad66bdf329e",
+    "title": "Taiwan rejects Beijing's accusations of obstructing Twin-City Forum",
+    "title_original": null,
+    "summary": "Taipei, Dec. 9 (CNA) Taiwan's top China affairs agency on Wednesday rejected Beijing's accusations that the government was obstructing cross-strait exchanges after Taiwanese authorities denied entry to two senior Shanghai officials ahead of the upcoming Taipei-Shanghai Twin-City Forum.",
+    "link": "https://focustaiwan.tw/politics/202612090022",
+    "link_key": "https://focustaiwan.tw/politics/202612090022",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-09T12:45:22+00:00"
+  },
+  {
+    "id": "9be3531f5a5487e522a1be8e13a9643ab0e7e8aa",
+    "title": "KMT, DPP outline nomination strategies for legislative by-elections",
+    "title_original": null,
+    "summary": "Taipei, Dec. 9 (CNA) The main opposition Kuomintang (KMT) said Wednesday it would use a \"drafting\" mechanism to nominate candidates for upcoming legislative by-elections, while the ruling Democratic Progressive Party (DPP) will establish a task force to consult with and mediate among potential candidates.",
+    "link": "https://focustaiwan.tw/politics/202612090021",
+    "link_key": "https://focustaiwan.tw/politics/202612090021",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-09T12:16:20+00:00"
+  },
+  {
+    "id": "c9620aa64c6f281ae1f0986d120f2b63734d0765",
+    "title": "What Comes Before Digital Participation? Taiwan and the Human Right to Question the Criteria",
+    "title_original": null,
+    "summary": "Written by Leon Tsvasman. True democracy requires more than letting citizens choose from pre-set options; it demands the power to question how issues are framed. Drawing on Taiwan’s civic-tech experiments, this essay explores how digital platforms and artificial intelligence shape public debate by arguing that…",
+    "link": "https://taiwaninsight.org/2026/12/09/what-comes-before-digital-participation-taiwan-and-the-human-right-to-question-the-criteria/",
+    "link_key": "https://taiwaninsight.org/2026/12/09/what-comes-before-digital-participation-taiwan-and-the-human-right-to-question-the-criteria/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-09T09:00:00+00:00"
+  },
+  {
+    "id": "bff34f323eedefdc0d251b2ce6272ed9c75abda4",
+    "title": "President Lai presides over ninth meeting of Healthy Taiwan Promotion Committee",
+    "title_original": null,
+    "summary": "On the afternoon of December 8, President Lai Ching-te presided over the ninth meeting of the Health...",
+    "link": "https://english.president.gov.tw/NEWS/7250",
+    "link_key": "https://english.president.gov.tw/NEWS/7250",
+    "source": "Office of the President - News",
+    "category": "government",
+    "published": "2026-12-09T08:08:13+00:00"
+  },
+  {
     "id": "0c44c017861cfe9b706b5b29ad47ce967620d8f4",
     "title": "Premier defends right not to countersign 11 bills",
     "title_original": null,
@@ -152,27 +240,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "dbc628092b9c847bfef83afdca1765cf30ae7968",
-    "title": "Taiwan's top envoy to Thailand named as new vice foreign minister",
-    "title_original": null,
-    "summary": "Taipei, Dec. 7 (CNA) Taiwan's representative to Thailand, Peter Lan (藍夏禮), has been named to take the place of Baushuan Ger (葛葆萱) as the country's vice foreign minister after Ger retires in the near future, a source told CNA Monday.",
-    "link": "https://focustaiwan.tw/politics/202612070020",
-    "link_key": "https://focustaiwan.tw/politics/202612070020",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-07T11:26:44+00:00"
-  },
-  {
-    "id": "ade184afbecd1a379b8b1408d47c49a9968e62dc",
-    "title": "What Does Taiwan Look Like from the Sea? The Ovayan Voyage to Batanes",
-    "title_original": null,
-    "summary": "Written by Stephen Hiu-fung Kei. Taking the Ovayan canoe’s 2026 voyage from Orchid Island to Batanes as its starting point, this article explores how Indigenous voyaging revives ancestral relationships across contemporary national borders. Through Tao–Ivatan connections and wider histories of maritime exchange, it…",
-    "link": "https://taiwaninsight.org/2026/12/07/what-does-taiwan-look-like-from-the-sea-the-ovayan-voyage-to-batanes/",
-    "link_key": "https://taiwaninsight.org/2026/12/07/what-does-taiwan-look-like-from-the-sea-the-ovayan-voyage-to-batanes/",
-    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
-    "category": "analysis",
-    "published": "2026-12-07T09:00:00+00:00"
   }
 ]
