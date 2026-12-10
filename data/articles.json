@@ -1,5 +1,49 @@
 [
   {
+    "id": "50a5eaed88845f62eb97407e3051ac4ad6763fd0",
+    "title": "President Lai attends 2026 Asia Democracy and Human Rights Award ceremony",
+    "title_original": null,
+    "summary": "On the morning of December 10, President Lai Ching-te presented the 2026 Asia Democracy and Human Ri...",
+    "link": "https://english.president.gov.tw/NEWS/7252",
+    "link_key": "https://english.president.gov.tw/NEWS/7252",
+    "source": "Office of the President - News",
+    "category": "government",
+    "published": "2026-12-10T09:46:36+00:00"
+  },
+  {
+    "id": "12d9fa8f23e7f30a98afce4df09f25e0b93c827f",
+    "title": "Anti-Fraud Is Not a Blank Check for Police Data Access",
+    "title_original": null,
+    "summary": "Written by Ying-Ying Tseng. This article argues that Taiwan’s anti-fraud efforts must not justify unrestricted police access to personal data. Drawing on misconduct findings in the 2025 Control Yuan report, existing legal safeguards and UK and Australian practice, it calls for task-specific access, risk-based…",
+    "link": "https://taiwaninsight.org/2026/12/10/anti-fraud-is-not-a-blank-check-for-police-data-access/",
+    "link_key": "https://taiwaninsight.org/2026/12/10/anti-fraud-is-not-a-blank-check-for-police-data-access/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-10T09:00:00+00:00"
+  },
+  {
+    "id": "0cf20663d1d2e32352955683f7808025e6145e37",
+    "title": "Cabinet moves to remove nuclear-free homeland goal from laws",
+    "title_original": null,
+    "summary": "Taipei, Dec. 10 (CNA) The Cabinet on Thursday approved draft amendments to four provisions in two laws governing Taiwan's energy and climate policies, proposing that the statutory goal of a nuclear-free homeland be replaced with a commitment to gradually achieve net-zero greenhouse gas emissions.",
+    "link": "https://focustaiwan.tw/politics/202612100015",
+    "link_key": "https://focustaiwan.tw/politics/202612100015",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-10T08:53:07+00:00"
+  },
+  {
+    "id": "2650029c65ce77bded825aa26acc8ffe85db8a1d",
+    "title": "Taiwan democracy an 'inspiration': Tibetan human rights award winner",
+    "title_original": null,
+    "summary": "Taipei, Dec. 10 (CNA) Tibetan Gyal Lo, winner of the 2026 Asia Democracy and Human Rights Award, said Thursday that he hopes Tibet will one day \"be free from Chinese occupation and colonial rule,\" and that he sees Taiwan's democracy as an inspiration to all advocates of freedom.",
+    "link": "https://focustaiwan.tw/politics/202612100009",
+    "link_key": "https://focustaiwan.tw/politics/202612100009",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-10T06:04:52+00:00"
+  },
+  {
     "id": "ad4352a104f5a9af499423b81b9a33547c86dce5",
     "title": "S Korea’s ruling party moves to impeach top judge",
     "title_original": null,
@@ -152,93 +196,5 @@
     "source": "Global Taiwan Brief (Global Taiwan Institute)",
     "category": "analysis",
     "published": "2026-12-08T19:40:42+00:00"
-  },
-  {
-    "id": "02de4e9197e94f8b374657e34199f8510296fa10",
-    "title": "President Lai meets delegation from Friends of Lee Teng-hui Association in Japan",
-    "title_original": null,
-    "summary": "On the afternoon of December 7, President Lai Ching-te met with a delegation of senior members from ...",
-    "link": "https://english.president.gov.tw/NEWS/7249",
-    "link_key": "https://english.president.gov.tw/NEWS/7249",
-    "source": "Office of the President - News",
-    "category": "government",
-    "published": "2026-12-08T09:53:03+00:00"
-  },
-  {
-    "id": "5a53f589fbf35d4b430cb66342ab8935b59c901b",
-    "title": "The Many Voices of Taiwan: Reflections on Writing Taiwan 22",
-    "title_original": null,
-    "summary": "Written by Tyrel Cameron Eskelson. This article reflects on the making of Taiwan 22: Travels in Paradox, a travel narrative that foregrounds the voices and everyday experiences of Taiwanese people. Through personal encounters, historical reflections, and conversations across political and cultural differences, the…",
-    "link": "https://taiwaninsight.org/2026/12/08/the-many-voices-of-taiwan-reflections-on-writing-taiwan-22/",
-    "link_key": "https://taiwaninsight.org/2026/12/08/the-many-voices-of-taiwan-reflections-on-writing-taiwan-22/",
-    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
-    "category": "analysis",
-    "published": "2026-12-08T09:00:00+00:00"
-  },
-  {
-    "id": "6a7da8255e2754206b08184049e9e027f116c939",
-    "title": "Premier Cho stands his ground amid official misconduct complaint",
-    "title_original": null,
-    "summary": "Taipei, Dec. 8 (CNA) Premier Cho Jung-tai (卓榮泰) on Tuesday stood by his decision not to countersign a series of bills he considers unconstitutional, after an opposition lawmaker filed a complaint with prosecutors accusing him of official misconduct.",
-    "link": "https://focustaiwan.tw/politics/202612080016",
-    "link_key": "https://focustaiwan.tw/politics/202612080016",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-08T08:48:46+00:00"
-  },
-  {
-    "id": "95a9b8d473551e7f4eb466a9ab67e1fad04dd28c",
-    "title": "President Lai meets cross-party parliamentary delegation from Czech Republic",
-    "title_original": null,
-    "summary": "On the morning of December 7, President Lai Ching-te met with a cross-party parliamentary delegation...",
-    "link": "https://english.president.gov.tw/NEWS/7248",
-    "link_key": "https://english.president.gov.tw/NEWS/7248",
-    "source": "Office of the President - News",
-    "category": "government",
-    "published": "2026-12-08T06:42:59+00:00"
-  },
-  {
-    "id": "9d34b56175e54497de083a580758746e3c73b9d2",
-    "title": "MAC head opposes foreign agent registration plan floated by Cabinet",
-    "title_original": null,
-    "summary": "Taipei, Dec. 8 (CNA) The Mainland Affairs Council (MAC), Taiwan's top cross-strait affairs agency, voiced opposition Tuesday to the Cabinet's consideration of a foreign agent registration system to deter people from assisting Chinese efforts to interfere in Taiwan.",
-    "link": "https://focustaiwan.tw/politics/202612080011",
-    "link_key": "https://focustaiwan.tw/politics/202612080011",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-08T06:37:34+00:00"
-  },
-  {
-    "id": "80df5f8e296838ac7c3f4487f7777555703c24b3",
-    "title": "TPP seeks probe into corporate investment scandal",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869080",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869080",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "56c9fb318de651766f08302b5d98eb0f56990f72",
-    "title": "Taiwan’s Thailand envoy tapped as vice foreign minister",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869083",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/08/2003869083",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-    "id": "f99d94ab52f6917c0ae2e9d690fd02ccab58383a",
-    "title": "Oversight aids national security",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/08/2003869059",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/08/2003869059",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-08T00:00:00+00:00"
   }
 ]
