@@ -1,5 +1,71 @@
 [
   {
+    "id": "f8aaca52bddec6c663a68d3113d1d8c0d1dda9c4",
+    "title": "Defense minister pledges to review reservist system",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869490",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869490",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "id": "e65496f659b7fd7bd22a7e9569e1cbd8a6d3f234",
+    "title": "Former anchor’s bail overturned in espionage case",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869491",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869491",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "id": "0853343adefc44c374b562ec3bfa21e67df49935",
+    "title": "US, Vietnam set to ink trade deal",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869508",
+    "link_key": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869508",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-15T00:00:00+00:00"
+  },
+  {
+    "id": "d54968b242324e76f28c08ead2072e873d413567",
+    "title": "KMT's Yu declared winner of Hualien magistrate race after recount",
+    "title_original": null,
+    "summary": "Taipei, Dec. 14 (CNA) The Hualien District Court on Monday confirmed that Kuomintang (KMT) candidate Yu Shu-chen (游淑貞) won the election for Hualien County magistrate, defeating her main opponent by only 238 votes.",
+    "link": "https://focustaiwan.tw/politics/202612140021",
+    "link_key": "https://focustaiwan.tw/politics/202612140021",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-14T12:11:40+00:00"
+  },
+  {
+    "id": "a457c90742548b65e55ef3eb3ec2b9a038c5b0b2",
+    "title": "Feeling Offu: Reading Taipei Story in Trumpian America Part I",
+    "title_original": null,
+    "summary": "Written by Sheng-mei Ma. This article connects resurgent American white supremacy with internalised racism in Asian American literature. Through a provocative reading of R. F. Kuang’s Taipei Story, the author explores themes of immigrant identity, self-Orientalism, and the author’s navigation of Western literary…",
+    "link": "https://taiwaninsight.org/2026/12/14/feeling-offu-reading-taipei-story-in-trumpian-america-part-i/",
+    "link_key": "https://taiwaninsight.org/2026/12/14/feeling-offu-reading-taipei-story-in-trumpian-america-part-i/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-14T09:00:00+00:00"
+  },
+  {
+    "id": "c760fd9436fc20b9ba6aa1042a4647efa81c3601",
+    "title": "President Lai attends 2026 Presidential Hackathon awards ceremony",
+    "title_original": null,
+    "summary": "On the afternoon of December 13, President Lai Ching-te attended the 2026 Presidential Hackathon awa...",
+    "link": "https://english.president.gov.tw/NEWS/7253",
+    "link_key": "https://english.president.gov.tw/NEWS/7253",
+    "source": "Office of the President - News",
+    "category": "government",
+    "published": "2026-12-14T08:27:16+00:00"
+  },
+  {
     "id": "71af8d1baacc383f913a41a48032007c0344284d",
     "title": "Vice premier discusses US tariffs, chips",
     "title_original": null,
@@ -53,71 +119,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-14T00:00:00+00:00"
-  },
-  {
-    "id": "1c5c1284ce3e2de9070884b44d887c09d81a1a0f",
-    "title": "Six F-16Vs expected to be delivered soon: lawmaker",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869366",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869366",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-    "id": "1cdca87896e4e1a85e4a9aa59620329b29d71edb",
-    "title": "Yunlin recount confirms DPP candidate Liu’s win",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869367",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/13/2003869367",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-    "id": "d6647bec6f6e997de23b2d1c8d3e1f64fc2787b8",
-    "title": "Premier outlines AI power plans",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869377",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-    "id": "02004f236d85c49d166a546729e279ca86f154e6",
-    "title": "Exercise shows possible results of a blockade",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869378",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869378",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-    "id": "9795c352923a53c2c7eba9e54ca5e2f69138b17e",
-    "title": "The case for bioregional water diplomacy",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/13/2003869361",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/13/2003869361",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
-  },
-  {
-    "id": "d3bfd382604c5f344e3387e5301e4d6d4aa3a66f",
-    "title": "Washington steps up pressure on Cuba: reports",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869393",
-    "link_key": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869393",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-13T00:00:00+00:00"
   }
 ]
