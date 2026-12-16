@@ -1,5 +1,60 @@
 [
   {
+    "id": "d200c40489245c8e7f4f177c223bba0ec11b7a79",
+    "title": "Report details election interference ops",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869553",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869553",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "id": "e578e06d0eba89486f6bbf664f562fe330979e58",
+    "title": "MOFA demurs on Haiti foreign aid question",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869558",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869558",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "id": "50a2236e92bc6b32141fabc814b19d2d1779f9d6",
+    "title": "MOFA youth project to include 41 programs",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869562",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869562",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
+    "id": "39119aa2b7c33301fbc6d798ce8b6ed6c798afcb",
+    "title": "Feeling Offu: Reading Taipei Story in Trumpian America Part II",
+    "title_original": null,
+    "summary": "Written by Sheng-mei Ma. Following Part I of the article and a critical reading of R.F. Kuang’s Taipei Story, the author examines cultural displacement, the erasure of Taiwanese subjectivity, and the flattening of local culture. Juxtaposing Kuang’s novel with works by Bai Xianyong and Edward Yang, the article…",
+    "link": "https://taiwaninsight.org/2026/12/15/feeling-offu-reading-taipei-story-in-trumpian-america-part-ii/",
+    "link_key": "https://taiwaninsight.org/2026/12/15/feeling-offu-reading-taipei-story-in-trumpian-america-part-ii/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-15T09:00:00+00:00"
+  },
+  {
+    "id": "89189c0f5e2e1cbf3821633b462eb9f55fa86a09",
+    "title": "Premier declines to comment on alleged submarine equipment smuggling",
+    "title_original": null,
+    "summary": "Taipei, Dec. 15 (CNA) Premier Cho Jung-tai (卓榮泰) declined to comment Tuesday on South Korean media reports of a police investigation into the suspected illegal export of submarine torpedo launch tubes to Taiwan, citing the strict confidentiality surrounding the government's submarine construction program.",
+    "link": "https://focustaiwan.tw/politics/202612150015",
+    "link_key": "https://focustaiwan.tw/politics/202612150015",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-15T08:04:38+00:00"
+  },
+  {
     "id": "f8aaca52bddec6c663a68d3113d1d8c0d1dda9c4",
     "title": "Defense minister pledges to review reservist system",
     "title_original": null,
@@ -64,60 +119,5 @@
     "source": "Office of the President - News",
     "category": "government",
     "published": "2026-12-14T08:27:16+00:00"
-  },
-  {
-    "id": "71af8d1baacc383f913a41a48032007c0344284d",
-    "title": "Vice premier discusses US tariffs, chips",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869416",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-14T00:00:00+00:00"
-  },
-  {
-    "id": "097f6e415e258cd0edcd95984fce088bc78037c6",
-    "title": "Funding rules tightened amid KMT’s China visit issue",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869418",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869418",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-14T00:00:00+00:00"
-  },
-  {
-    "id": "9cafebc53060026c480157f02493ac9d682dfe56",
-    "title": "US tariff rate on Taiwan to fall below 13 percent",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-14T00:00:00+00:00"
-  },
-  {
-    "id": "c396008eac57ddb54a90896c09ae4affe64e01c9",
-    "title": "KMT members call for clearer policy on China ties",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869429",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869429",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-14T00:00:00+00:00"
-  },
-  {
-    "id": "ff999b954cd50b304cc90a1a6ed41f33c9e485d8",
-    "title": "DPP sounds alarm on risks linked to Chinese ID papers",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869430",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869430",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-14T00:00:00+00:00"
   }
 ]
