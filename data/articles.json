@@ -1,5 +1,82 @@
 [
   {
+    "id": "2470a6e0c984ef8559104dfeb41c0cb3d885bd6f",
+    "title": "NSC preparing for 2028 election disinformation",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869886",
+    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869886",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "id": "fa29fd3450450b1400b369eb7776a0f4eb431741",
+    "title": "Two Keelung city councilors withdraw from KMT",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869887",
+    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869887",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "id": "7ad24f00ff386a637c110c63beb35a5f11b74155",
+    "title": "Marcos nominates Senator Sotto for vice president",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869888",
+    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869888",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "id": "a2cbf7b530a12df417cea960bde68711cade7308",
+    "title": "Xiamen bridge a tool for invasion: security official",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869895",
+    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869895",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "id": "d04113ecaf98a1fd0a7b16a50275acea82761cc4",
+    "title": "Donovan’s Deep Dives: The TPP wants a 2028 deal. The KMT’s Cheng is in no rush",
+    "title_original": null,
+    "summary": "",
+    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/22/2003869884",
+    "link_key": "https://www.taipeitimes.com/News/feat/archives/2026/12/22/2003869884",
+    "source": "Taipei Times",
+    "category": "press_en",
+    "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "id": "a91dc631cf3445b3efcd03f91a6b98519887a53d",
+    "title": "Lake America = Chinese Taipei",
+    "title_original": null,
+    "summary": "Written by Sheng-mei Ma. This article examines geopolitical parallels and anxieties surrounding hegemonic power over middle powers. Through personal reflection and symbolic imagery, it advocates for international solidarity and self-defence among nations to counter authoritarianism, environmental crises, and global…",
+    "link": "https://taiwaninsight.org/2026/12/21/lake-america-chinese-taipei/",
+    "link_key": "https://taiwaninsight.org/2026/12/21/lake-america-chinese-taipei/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-21T09:00:00+00:00"
+  },
+  {
+    "id": "9f63e61bbf5bfbfa72307aa1d63a62f4d1ede2ee",
+    "title": "President Lai meets European Democratic Party delegation from European Parliament",
+    "title_original": null,
+    "summary": "On the morning of December 21, President Lai Ching-te met with a delegation of members of the Europe...",
+    "link": "https://english.president.gov.tw/NEWS/7254",
+    "link_key": "https://english.president.gov.tw/NEWS/7254",
+    "source": "Office of the President - News",
+    "category": "government",
+    "published": "2026-12-21T06:40:45+00:00"
+  },
+  {
     "id": "f0c3cfe17c1b7a6a88ccad74fe7e66144c2a6144",
     "title": "China escalates election interference: researcher",
     "title_original": null,
@@ -64,27 +141,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-20T00:00:00+00:00"
-  },
-  {
-    "id": "5a2906bc0987136f1296c584035972272f85aba3",
-    "title": "KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections",
-    "title_original": null,
-    "summary": "Taipei, Dec. 19 (CNA) Leaders of the opposition Kuomintang (KMT) and Taiwan People's Party (TPP) have signaled a willingness to cooperate in the 2028 presidential and legislative elections, with some wanting a joint presidential ticket to be decided no later than the end of March next year.",
-    "link": "https://focustaiwan.tw/politics/202612190012",
-    "link_key": "https://focustaiwan.tw/politics/202612190012",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-19T11:18:29+00:00"
-  },
-  {
-    "id": "304f7e83806a48d721f297b2578fa66adc526729",
-    "title": "New Taipei mayor-elect Lee names TPP secretary-general as deputy mayor",
-    "title_original": null,
-    "summary": "New Taipei, Dec. 19 (CNA) New Taipei Mayor-elect Lee Shu-chuan (李四川) on Saturday announced his incoming city government team, appointing Taiwan People's Party (TPP) Secretary-General Chou Yu-hsiu (周榆修) as one of his deputy mayors.",
-    "link": "https://focustaiwan.tw/politics/202612190009",
-    "link_key": "https://focustaiwan.tw/politics/202612190009",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-19T09:46:22+00:00"
   }
 ]
