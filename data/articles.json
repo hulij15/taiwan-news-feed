@@ -1,5 +1,27 @@
 [
   {
+    "id": "99eca351e1b607daaeec0ee2f2a1c3c9bb9e9f5a",
+    "title": "Minding the Gap: How to Read Taiwan’s Local Politics",
+    "title_original": null,
+    "summary": "Written by Urda Yen. While international media frame Taiwan’s November 2026 local elections as a binary Blue-versus-Green referendum, independents actually captured over half of township-level seats. Drawing on The Reader on Taiwanese Local Politics, this article explores the \"politics of the gap,\" showing how local…",
+    "link": "https://taiwaninsight.org/2026/12/22/minding-the-gap-how-to-read-taiwans-local-politics/",
+    "link_key": "https://taiwaninsight.org/2026/12/22/minding-the-gap-how-to-read-taiwans-local-politics/",
+    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
+    "category": "analysis",
+    "published": "2026-12-22T09:00:00+00:00"
+  },
+  {
+    "id": "b1fe7357a5b74cb1ffa4e93795754d99384bb633",
+    "title": "Premier, major parties question ruling overturning police killer's sentence",
+    "title_original": null,
+    "summary": "Taipei, Dec. 22 (CNA) Premier Cho Jung-tai (卓榮泰) and representatives of Taiwan's major political parties on Tuesday questioned a Taiwan High Court ruling last week that overturned the death sentence of a man convicted of killing two police officers in 2022, amid widespread public outrage.",
+    "link": "https://focustaiwan.tw/politics/202612220013",
+    "link_key": "https://focustaiwan.tw/politics/202612220013",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-22T07:45:31+00:00"
+  },
+  {
     "id": "72d1833aef698daa5bc333468c0f6a06b5498bdb",
     "title": "Chinese rocket carrying satellite passes through Taiwan's ADIZ: MND",
     "title_original": null,
@@ -108,16 +130,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-21T00:00:00+00:00"
-  },
-  {
-    "id": "fde9f038958e8971cb4a4b1143ead42872ebf1ac",
-    "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-    "title_original": null,
-    "summary": "New Delhi, Dec. 20 (CNA) Taiwan's representative to India Chen Mu-min (陳牧民) on Saturday called on India to express stronger and clearer support for peace and stability across the Taiwan Strait, saying cross-strait stability is closely tied to India's security interests.",
-    "link": "https://focustaiwan.tw/politics/202612200011",
-    "link_key": "https://focustaiwan.tw/politics/202612200011",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-20T12:01:22+00:00"
   }
 ]
