@@ -1,5 +1,16 @@
 [
   {
+    "id": "72d1833aef698daa5bc333468c0f6a06b5498bdb",
+    "title": "Chinese rocket carrying satellite passes through Taiwan's ADIZ: MND",
+    "title_original": null,
+    "summary": "Taipei, Dec. 22 (CNA) A Chinese rocket carrying a satellite passed through the southwestern part of Taiwan's air defense identification zone (ADIZ) but posed no threat to Taiwan, the Ministry of National Defense (MND) said Tuesday.",
+    "link": "https://focustaiwan.tw/politics/202612220006",
+    "link_key": "https://focustaiwan.tw/politics/202612220006",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-22T03:17:11+00:00"
+  },
+  {
     "id": "2470a6e0c984ef8559104dfeb41c0cb3d885bd6f",
     "title": "NSC preparing for 2028 election disinformation",
     "title_original": null,
@@ -108,38 +119,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-12-20T12:01:22+00:00"
-  },
-  {
-    "id": "b8d37575b411beab2cc80c23e97245ee3be50534",
-    "title": "MOFA rebukes Trump chip quip",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869782",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869782",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-20T00:00:00+00:00"
-  },
-  {
-    "id": "fb6af070ddde7b376948f3b41a8b420c718d1442",
-    "title": "KMT’s Lee Shu-chuan names team",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869785",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869785",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-20T00:00:00+00:00"
-  },
-  {
-    "id": "8c2585cd9889400c655d20ada6bc99b16ab7190b",
-    "title": "Local elections a setback for China",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869766",
-    "link_key": "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869766",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-20T00:00:00+00:00"
   }
 ]
