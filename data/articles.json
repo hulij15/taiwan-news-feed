@@ -1,5 +1,16 @@
 [
   {
+    "id": "c79e6e52cc245630a1f12dc31ad91d7dccc33d12",
+    "title": "KMT wins 14 of 22 local council speakerships",
+    "title_original": null,
+    "summary": "Taipei, Dec. 25 (CNA) The Kuomintang (KMT) secured 14 of Taiwan's 22 city and county council speakerships, including in Changhua County, where a councilor backed by the Democratic Progressive Party (DPP) defeated the KMT's official nominee.",
+    "link": "https://focustaiwan.tw/politics/202612250010",
+    "link_key": "https://focustaiwan.tw/politics/202612250010",
+    "source": "Focus Taiwan (CNA English News)",
+    "category": "wire_en",
+    "published": "2026-12-25T10:40:57+00:00"
+  },
+  {
     "id": "9d3c3dd3abfa2c05f7ec3213bebdda896086850b",
     "title": "Foreign ministry calls for release of Jimmy Lai",
     "title_original": null,
@@ -108,27 +119,5 @@
     "source": "Taipei Times",
     "category": "press_en",
     "published": "2026-12-24T00:00:00+00:00"
-  },
-  {
-    "id": "917500f319a62d475440ddaa056624a624f28db3",
-    "title": "The Inversion of Clientelism in Miaoli",
-    "title_original": null,
-    "summary": "Written by Jim-Iu Siau. Using Miaoli County as a case study, this article traces how Taiwan’s patron-client politics evolved from authoritarian rule to democratic deepening. It shows how the Kuomintang once controlled local factions through monopolistic rents, before economic liberalisation, democratisation, and…",
-    "link": "https://taiwaninsight.org/2026/12/23/the-inversion-of-clientelism-in-miaoli/",
-    "link_key": "https://taiwaninsight.org/2026/12/23/the-inversion-of-clientelism-in-miaoli/",
-    "source": "Taiwan Insight (Taiwan Research Hub, U. Nottingham)",
-    "category": "analysis",
-    "published": "2026-12-23T09:00:00+00:00"
-  },
-  {
-    "id": "c5e643656ed641fd3c5f0affc2d7b27a76bde156",
-    "title": "Huang Kuo-chang re-elected to four-year term as TPP chair",
-    "title_original": null,
-    "summary": "Taipei, Dec. 23 (CNA) The top executive body of the opposition Taiwan People's Party (TPP) on Wednesday confirmed the re-election of Chairman Huang Kuo-chang (黃國昌), whose new term as party chief will extend until Dec. 31, 2030.",
-    "link": "https://focustaiwan.tw/politics/202612230015",
-    "link_key": "https://focustaiwan.tw/politics/202612230015",
-    "source": "Focus Taiwan (CNA English News)",
-    "category": "wire_en",
-    "published": "2026-12-23T08:46:48+00:00"
   }
 ]
