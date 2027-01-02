@@ -33,6 +33,17 @@
     "published": "2027-01-02T00:00:00+00:00"
   },
   {
+    "id": "62eb88fb36a1ad6647a3809d6ec63a730c1e1f52",
+    "title": "中英對照讀新聞》Italian authorities say U.S. farm bill allows food identity theft義大利當局指美國農業法案縱容竊取食品名稱",
+    "title_original": "中英對照讀新聞》Italian authorities say U.S. farm bill allows food identity theft義大利當局指美國農業法案縱容竊取食品名稱",
+    "summary": "◎國際新聞中心 Italian officials are taking issue with a new U.S. law that allows American producers to export cheese and other foods with Italian names, sa…",
+    "link": "https://news.ltn.com.tw/news/world/paper/1784528",
+    "link_key": "https://news.ltn.com.tw/news/world/paper/1784528",
+    "source": "Liberty Times - International",
+    "category": "press_zh",
+    "published": "2027-01-01T21:30:00+00:00"
+  },
+  {
     "id": "38216e7f1657a1781cc9010561b5f907574dd31c",
     "title": "Scholars see stability as priority for Taipei, Beijing in New Year",
     "title_original": null,
@@ -152,49 +163,5 @@
     "source": "Focus Taiwan (CNA English News)",
     "category": "wire_en",
     "published": "2026-12-31T03:17:57+00:00"
-  },
-  {
-    "id": "38639020f21ee1d4f1582a8faa3149d281eee61b",
-    "title": "DPP, KMT call for investigation of controversial CUPP",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
-    "link_key": "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-31T00:00:00+00:00"
-  },
-  {
-    "id": "78d9ac0218566313c80b5259fdc557e0dafe076f",
-    "title": "Parties finalize choices for March by-election",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870390",
-    "link_key": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870390",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-31T00:00:00+00:00"
-  },
-  {
-    "id": "49fd605ff2ae218df8e8ac9709439542e78963b7",
-    "title": "Beijing told Thailand to block journalist’s exit",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870399",
-    "link_key": "https://www.taipeitimes.com/News/world/archives/2026/12/31/2003870399",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-31T00:00:00+00:00"
-  },
-  {
-    "id": "d8223b4277516e28ac36b310f7340d0775152c5d",
-    "title": "Donovan’s Deep Dives: Who calls the shots in the KMT’s 2028 campaign?",
-    "title_original": null,
-    "summary": "",
-    "link": "https://www.taipeitimes.com/News/feat/archives/2026/12/31/2003870372",
-    "link_key": "https://www.taipeitimes.com/News/feat/archives/2026/12/31/2003870372",
-    "source": "Taipei Times",
-    "category": "press_en",
-    "published": "2026-12-31T00:00:00+00:00"
   }
 ]
